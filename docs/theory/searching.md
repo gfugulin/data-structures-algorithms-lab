@@ -1,0 +1,7 @@
+# Searching
+
+Linear search examines elements in order and returns the first match, or no result after exhausting the input. It works on unsorted data, does not mutate the range, uses O(1) auxiliary space, O(1) best-case and O(n) worst-case time. With a uniformly distributed matching position, its average time is Θ(n); the average depends on the query distribution. An empty range yields no result.
+
+Binary search requires a nondecreasing range; its result on input violating this precondition is unspecified by this contract. The half-open interval `[lo, hi)` initially spans the entire range. At each iteration all elements before `lo` are strictly less than the target, and all elements at or after `hi` are greater than or equal to it. Comparing the middle element to the target discards one half while preserving those facts. When `lo == hi`, that position is the first element not less than the target; an equality check distinguishes the first occurrence from absence. `lo + (hi - lo) / 2` avoids summing two potentially large indices, and no subtraction from zero is required.
+
+For this lower-bound-style implementation, interval halving takes Θ(log n) iterations in the best, average and worst cases as n grows; empty input is O(1). Auxiliary space is O(1). Binary search can reduce comparisons on sorted data, but obtaining and maintaining sorted data has a cost that is not included in a search call. No empirical speed claim is made.
