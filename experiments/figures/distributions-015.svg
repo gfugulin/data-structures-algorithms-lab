@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="700" viewBox="0 0 1100 700">
+<rect width="1100" height="700" fill="white"/>
+<text x="55" y="35" font-size="20">Distributions / 67d013f4d88f1f3bd1d681c471b70339a5f4a01a / false / Release / 12345 / std-vector / append / unreserved / verified_clean</text>
+<text x="55" y="62" font-size="13">log10(n) vs log10(nanoseconds per append); labels include sample counts</text>
+<path d="M80 90 V590 H750" fill="none" stroke="black"/>
+<circle cx="80.0" cy="90.0" r="3" fill="#1664a6"><title>n=100, nanoseconds per append=49.5, samples=10</title></circle>
+<circle cx="247.5" cy="389.5" r="3" fill="#1664a6"><title>n=1000, nanoseconds per append=4.82, samples=10</title></circle>
+<circle cx="415.0" cy="590.0" r="3" fill="#1664a6"><title>n=10000, nanoseconds per append=1.01, samples=10</title></circle>
+<circle cx="582.5" cy="447.4" r="3" fill="#1664a6"><title>n=100000, nanoseconds per append=3.07, samples=10</title></circle>
+<circle cx="750.0" cy="446.2" r="3" fill="#1664a6"><title>n=1000000, nanoseconds per append=3.1, samples=10</title></circle>
+<polyline points="80.0,90.0 247.5,389.5 415.0,590.0 582.5,447.4 750.0,446.2" fill="none" stroke="#1664a6"/>
+<text x="770" y="100" font-size="11" fill="#1664a6">std-vector / duplicates / unreserved / 67d013f4 </text>
+<circle cx="80.0" cy="319.3" r="3" fill="#b94b31"><title>n=100, nanoseconds per append=8.32, samples=10</title></circle>
+<circle cx="247.5" cy="429.1" r="3" fill="#b94b31"><title>n=1000, nanoseconds per append=3.54, samples=10</title></circle>
+<circle cx="415.0" cy="588.6" r="3" fill="#b94b31"><title>n=10000, nanoseconds per append=1.02, samples=10</title></circle>
+<circle cx="582.5" cy="420.7" r="3" fill="#b94b31"><title>n=100000, nanoseconds per append=3.78, samples=10</title></circle>
+<circle cx="750.0" cy="456.9" r="3" fill="#b94b31"><title>n=1000000, nanoseconds per append=2.85, samples=10</title></circle>
+<polyline points="80.0,319.3 247.5,429.1 415.0,588.6 582.5,420.7 750.0,456.9" fill="none" stroke="#b94b31"/>
+<text x="770" y="120" font-size="11" fill="#b94b31">std-vector / equal / unreserved / 67d013f4 / see</text>
+<circle cx="80.0" cy="161.0" r="3" fill="#22805e"><title>n=100, nanoseconds per append=28.5, samples=10</title></circle>
+<circle cx="247.5" cy="428.9" r="3" fill="#22805e"><title>n=1000, nanoseconds per append=3.55, samples=10</title></circle>
+<circle cx="415.0" cy="474.4" r="3" fill="#22805e"><title>n=10000, nanoseconds per append=2.49, samples=10</title></circle>
+<circle cx="582.5" cy="437.7" r="3" fill="#22805e"><title>n=100000, nanoseconds per append=3.31, samples=10</title></circle>
+<circle cx="750.0" cy="453.1" r="3" fill="#22805e"><title>n=1000000, nanoseconds per append=2.94, samples=10</title></circle>
+<polyline points="80.0,161.0 247.5,428.9 415.0,474.4 582.5,437.7 750.0,453.1" fill="none" stroke="#22805e"/>
+<text x="770" y="140" font-size="11" fill="#22805e">std-vector / nearly / unreserved / 67d013f4 / se</text>
+<circle cx="80.0" cy="326.5" r="3" fill="#8d58a5"><title>n=100, nanoseconds per append=7.87, samples=10</title></circle>
+<circle cx="247.5" cy="332.0" r="3" fill="#8d58a5"><title>n=1000, nanoseconds per append=7.54, samples=10</title></circle>
+<circle cx="415.0" cy="508.1" r="3" fill="#8d58a5"><title>n=10000, nanoseconds per append=1.92, samples=10</title></circle>
+<circle cx="582.5" cy="420.1" r="3" fill="#8d58a5"><title>n=100000, nanoseconds per append=3.8, samples=10</title></circle>
+<circle cx="750.0" cy="431.0" r="3" fill="#8d58a5"><title>n=1000000, nanoseconds per append=3.49, samples=10</title></circle>
+<polyline points="80.0,326.5 247.5,332.0 415.0,508.1 582.5,420.1 750.0,431.0" fill="none" stroke="#8d58a5"/>
+<text x="770" y="160" font-size="11" fill="#8d58a5">std-vector / random / unreserved / 67d013f4 / se</text>
+<circle cx="80.0" cy="249.4" r="3" fill="#b28518"><title>n=100, nanoseconds per append=14.3, samples=10</title></circle>
+<circle cx="247.5" cy="519.4" r="3" fill="#b28518"><title>n=1000, nanoseconds per append=1.75, samples=10</title></circle>
+<circle cx="415.0" cy="531.6" r="3" fill="#b28518"><title>n=10000, nanoseconds per append=1.59, samples=10</title></circle>
+<circle cx="582.5" cy="459.5" r="3" fill="#b28518"><title>n=100000, nanoseconds per append=2.79, samples=10</title></circle>
+<circle cx="750.0" cy="450.2" r="3" fill="#b28518"><title>n=1000000, nanoseconds per append=3, samples=10</title></circle>
+<polyline points="80.0,249.4 247.5,519.4 415.0,531.6 582.5,459.5 750.0,450.2" fill="none" stroke="#b28518"/>
+<text x="770" y="180" font-size="11" fill="#b28518">std-vector / reverse / unreserved / 67d013f4 / s</text>
+<circle cx="80.0" cy="159.9" r="3" fill="#545b73"><title>n=100, nanoseconds per append=28.8, samples=10</title></circle>
+<circle cx="247.5" cy="404.2" r="3" fill="#545b73"><title>n=1000, nanoseconds per append=4.3, samples=10</title></circle>
+<circle cx="415.0" cy="542.0" r="3" fill="#545b73"><title>n=10000, nanoseconds per append=1.47, samples=10</title></circle>
+<circle cx="582.5" cy="435.3" r="3" fill="#545b73"><title>n=100000, nanoseconds per append=3.37, samples=10</title></circle>
+<circle cx="750.0" cy="456.9" r="3" fill="#545b73"><title>n=1000000, nanoseconds per append=2.85, samples=10</title></circle>
+<polyline points="80.0,159.9 247.5,404.2 415.0,542.0 582.5,435.3 750.0,456.9" fill="none" stroke="#545b73"/>
+<text x="770" y="200" font-size="11" fill="#545b73">std-vector / sorted / unreserved / 67d013f4 / se</text>
+<text x="80" y="620" font-size="12">n: 100–1000000</text>
+<text x="80" y="640" font-size="12">nanoseconds per append: 1.01–49.5</text></svg>

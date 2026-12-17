@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="700" viewBox="0 0 1100 700">
+<rect width="1100" height="700" fill="white"/>
+<text x="55" y="35" font-size="20">67d013f4d88f1f3bd1d681c471b70339a5f4a01a / false / Release / 12345 / duplicates / append / reserved / verified_clean</text>
+<text x="55" y="62" font-size="13">log10(n) vs log10(nanoseconds per append); labels include sample counts</text>
+<path d="M80 90 V590 H750" fill="none" stroke="black"/>
+<circle cx="80.0" cy="237.9" r="3" fill="#1664a6"><title>n=100, nanoseconds per append=2.4, samples=10</title></circle>
+<circle cx="247.5" cy="264.5" r="3" fill="#1664a6"><title>n=1000, nanoseconds per append=2.24, samples=10</title></circle>
+<circle cx="415.0" cy="312.2" r="3" fill="#1664a6"><title>n=10000, nanoseconds per append=1.98, samples=10</title></circle>
+<circle cx="582.5" cy="291.4" r="3" fill="#1664a6"><title>n=100000, nanoseconds per append=2.09, samples=10</title></circle>
+<circle cx="750.0" cy="290.9" r="3" fill="#1664a6"><title>n=1000000, nanoseconds per append=2.09, samples=10</title></circle>
+<polyline points="80.0,237.9 247.5,264.5 415.0,312.2 582.5,291.4 750.0,290.9" fill="none" stroke="#1664a6"/>
+<text x="770" y="100" font-size="11" fill="#1664a6">intvector / duplicates / reserved / 67d013f4 / s</text>
+<circle cx="80.0" cy="501.7" r="3" fill="#b94b31"><title>n=100, nanoseconds per append=1.21, samples=10</title></circle>
+<circle cx="247.5" cy="588.2" r="3" fill="#b94b31"><title>n=1000, nanoseconds per append=0.962, samples=10</title></circle>
+<circle cx="415.0" cy="590.0" r="3" fill="#b94b31"><title>n=10000, nanoseconds per append=0.957, samples=10</title></circle>
+<circle cx="582.5" cy="304.0" r="3" fill="#b94b31"><title>n=100000, nanoseconds per append=2.02, samples=10</title></circle>
+<circle cx="750.0" cy="90.0" r="3" fill="#b94b31"><title>n=1000000, nanoseconds per append=3.53, samples=10</title></circle>
+<polyline points="80.0,501.7 247.5,588.2 415.0,590.0 582.5,304.0 750.0,90.0" fill="none" stroke="#b94b31"/>
+<text x="770" y="120" font-size="11" fill="#b94b31">std-vector / duplicates / reserved / 67d013f4 / </text>
+<text x="80" y="620" font-size="12">n: 100–1000000</text>
+<text x="80" y="640" font-size="12">nanoseconds per append: 0.957–3.53</text></svg>

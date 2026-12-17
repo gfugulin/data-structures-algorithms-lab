@@ -1,3 +1,6 @@
 # Preserve byte-identical experiment evidence across Windows and Linux checkouts;
 # environment.json records SHA-256 hashes of these raw files.
 /experiments/raw/* -text
+
+# Retain exact bytes for hashes of generated experiment artifacts.
+/experiments/** -text whitespace=cr-at-eol

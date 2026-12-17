@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="700" viewBox="0 0 1100 700">
+<rect width="1100" height="700" fill="white"/>
+<text x="55" y="35" font-size="20">67d013f4d88f1f3bd1d681c471b70339a5f4a01a / false / Release / 12345 / reverse / sort / verified_clean</text>
+<text x="55" y="62" font-size="13">log10(n) vs log10(nanoseconds per sort); labels include sample counts</text>
+<path d="M80 90 V590 H750" fill="none" stroke="black"/>
+<circle cx="80.0" cy="531.5" r="3" fill="#1664a6"><title>n=100, nanoseconds per sort=3.22e+03, samples=10</title></circle>
+<circle cx="247.5" cy="372.0" r="3" fill="#1664a6"><title>n=1000, nanoseconds per sort=2.14e+05, samples=10</title></circle>
+<circle cx="415.0" cy="196.6" r="3" fill="#1664a6"><title>n=10000, nanoseconds per sort=2.16e+07, samples=10</title></circle>
+<polyline points="80.0,531.5 247.5,372.0 415.0,196.6" fill="none" stroke="#1664a6"/>
+<text x="770" y="100" font-size="11" fill="#1664a6">insertion / reverse / 67d013f4 / seed=12345</text>
+<circle cx="80.0" cy="517.9" r="3" fill="#b94b31"><title>n=100, nanoseconds per sort=4.6e+03, samples=10</title></circle>
+<circle cx="247.5" cy="468.1" r="3" fill="#b94b31"><title>n=1000, nanoseconds per sort=1.71e+04, samples=10</title></circle>
+<circle cx="415.0" cy="374.3" r="3" fill="#b94b31"><title>n=10000, nanoseconds per sort=2.01e+05, samples=10</title></circle>
+<circle cx="582.5" cy="278.2" r="3" fill="#b94b31"><title>n=100000, nanoseconds per sort=2.52e+06, samples=10</title></circle>
+<circle cx="750.0" cy="185.6" r="3" fill="#b94b31"><title>n=1000000, nanoseconds per sort=2.88e+07, samples=10</title></circle>
+<polyline points="80.0,517.9 247.5,468.1 415.0,374.3 582.5,278.2 750.0,185.6" fill="none" stroke="#b94b31"/>
+<text x="770" y="120" font-size="11" fill="#b94b31">merge / reverse / 67d013f4 / seed=12345</text>
+<circle cx="80.0" cy="532.4" r="3" fill="#22805e"><title>n=100, nanoseconds per sort=3.15e+03, samples=10</title></circle>
+<circle cx="247.5" cy="455.9" r="3" fill="#22805e"><title>n=1000, nanoseconds per sort=2.35e+04, samples=10</title></circle>
+<circle cx="415.0" cy="344.1" r="3" fill="#22805e"><title>n=10000, nanoseconds per sort=4.45e+05, samples=10</title></circle>
+<circle cx="582.5" cy="219.2" r="3" fill="#22805e"><title>n=100000, nanoseconds per sort=1.19e+07, samples=10</title></circle>
+<circle cx="750.0" cy="90.0" r="3" fill="#22805e"><title>n=1000000, nanoseconds per sort=3.56e+08, samples=10</title></circle>
+<polyline points="80.0,532.4 247.5,455.9 415.0,344.1 582.5,219.2 750.0,90.0" fill="none" stroke="#22805e"/>
+<text x="770" y="140" font-size="11" fill="#22805e">quick / reverse / 67d013f4 / seed=12345</text>
+<circle cx="80.0" cy="590.0" r="3" fill="#8d58a5"><title>n=100, nanoseconds per sort=692, samples=10</title></circle>
+<circle cx="247.5" cy="520.3" r="3" fill="#8d58a5"><title>n=1000, nanoseconds per sort=4.32e+03, samples=10</title></circle>
+<circle cx="415.0" cy="429.8" r="3" fill="#8d58a5"><title>n=10000, nanoseconds per sort=4.67e+04, samples=10</title></circle>
+<circle cx="582.5" cy="337.4" r="3" fill="#8d58a5"><title>n=100000, nanoseconds per sort=5.31e+05, samples=10</title></circle>
+<circle cx="750.0" cy="240.3" r="3" fill="#8d58a5"><title>n=1000000, nanoseconds per sort=6.84e+06, samples=10</title></circle>
+<polyline points="80.0,590.0 247.5,520.3 415.0,429.8 582.5,337.4 750.0,240.3" fill="none" stroke="#8d58a5"/>
+<text x="770" y="160" font-size="11" fill="#8d58a5">std-sort / reverse / 67d013f4 / seed=12345</text>
+<text x="80" y="620" font-size="12">n: 100–1000000</text>
+<text x="80" y="640" font-size="12">nanoseconds per sort: 691–3.56e+08</text></svg>

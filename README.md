@@ -66,7 +66,16 @@ python3 scripts/analyze_benchmarks.py build/experiments-run/samples.csv build/ex
 python3 scripts/report_benchmarks.py build/experiments-run build/experiments-run/analysis/summary.csv build/experiments-run/analysis/report.md
 ```
 
-The runner requires a clean committed source revision and records a fresh Release build, two warmups, timings, distinct untimed counters and provenance. The source revision and raw samples must be retained unchanged. See the [benchmark protocol](docs/benchmark-protocol.md) and [ADR-004](docs/decisions/ADR-004-benchmark-methodology.md). Public-candidate experiments and figures have not yet been generated.
+The runner requires a clean committed source revision and records a fresh Release build, two warmups, timings, distinct untimed counters and provenance. The source revision and raw samples must be retained unchanged. See the [benchmark protocol](docs/benchmark-protocol.md) and [ADR-004](docs/decisions/ADR-004-benchmark-methodology.md). The [experiment report](experiments/reports/report.md), [raw samples](experiments/raw/samples.csv), [summary](experiments/processed/summary.csv) and [reproduction notes](experiments/protocols/README.md) record one run against source commit `67d013f4d88f1f3bd1d681c471b70339a5f4a01a`.
+
+
+## Observed results
+
+On one Ubuntu WSL2 environment with GCC 15.2.0, the bounded Release run collected 4,680 valid timing samples and explicitly skipped 120 insertion-sort records above 10,000 elements. The IntVector growth trace had 21 transitions and reached capacity 1,048,576 after one million appends. For random inputs of one million integers, median hit timings were 20.49 ns per binary query and 228,315.13 ns per linear query over ten repetitions. The linear-query interquartile range was about 204,386 ns. Search input was sorted in advance, sorting cost was excluded, and the two methods use different batch sizes; cache behavior and batching limit interpretation. These observations do not establish a universal ranking or prove asymptotic complexity.
+
+![Random input sorting scalability](experiments/figures/scaling-019.svg)
+
+![Random input search hit scalability](experiments/figures/scaling-017.svg)
 
 ## Limitations and roadmap
 

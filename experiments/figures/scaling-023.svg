@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="700" viewBox="0 0 1100 700">
+<rect width="1100" height="700" fill="white"/>
+<text x="55" y="35" font-size="20">67d013f4d88f1f3bd1d681c471b70339a5f4a01a / false / Release / 12345 / reverse / search / miss / verified_clean</text>
+<text x="55" y="62" font-size="13">log10(n) vs log10(nanoseconds per query); labels include sample counts</text>
+<path d="M80 90 V590 H750" fill="none" stroke="black"/>
+<circle cx="80.0" cy="590.0" r="3" fill="#1664a6"><title>n=100, nanoseconds per query=4.74, samples=10</title></circle>
+<circle cx="247.5" cy="574.3" r="3" fill="#1664a6"><title>n=1000, nanoseconds per query=6.81, samples=10</title></circle>
+<circle cx="415.0" cy="560.9" r="3" fill="#1664a6"><title>n=10000, nanoseconds per query=9.25, samples=10</title></circle>
+<circle cx="582.5" cy="537.5" r="3" fill="#1664a6"><title>n=100000, nanoseconds per query=15.9, samples=10</title></circle>
+<circle cx="750.0" cy="543.8" r="3" fill="#1664a6"><title>n=1000000, nanoseconds per query=13.7, samples=10</title></circle>
+<polyline points="80.0,590.0 247.5,574.3 415.0,560.9 582.5,537.5 750.0,543.8" fill="none" stroke="#1664a6"/>
+<text x="770" y="100" font-size="11" fill="#1664a6">binary / reverse / miss / 67d013f4 / seed=12345</text>
+<circle cx="80.0" cy="506.6" r="3" fill="#b94b31"><title>n=100, nanoseconds per query=32.4, samples=10</title></circle>
+<circle cx="247.5" cy="418.3" r="3" fill="#b94b31"><title>n=1000, nanoseconds per query=248, samples=10</title></circle>
+<circle cx="415.0" cy="292.2" r="3" fill="#b94b31"><title>n=10000, nanoseconds per query=4.53e+03, samples=10</title></circle>
+<circle cx="582.5" cy="220.0" r="3" fill="#b94b31"><title>n=100000, nanoseconds per query=2.39e+04, samples=10</title></circle>
+<circle cx="750.0" cy="105.5" r="3" fill="#b94b31"><title>n=1000000, nanoseconds per query=3.36e+05, samples=10</title></circle>
+<polyline points="80.0,506.6 247.5,418.3 415.0,292.2 582.5,220.0 750.0,105.5" fill="none" stroke="#b94b31"/>
+<text x="770" y="120" font-size="11" fill="#b94b31">linear / reverse / miss / 67d013f4 / seed=12345</text>
+<circle cx="80.0" cy="528.7" r="3" fill="#22805e"><title>n=100, nanoseconds per query=19.5, samples=10</title></circle>
+<circle cx="247.5" cy="428.3" r="3" fill="#22805e"><title>n=1000, nanoseconds per query=197, samples=10</title></circle>
+<circle cx="415.0" cy="331.5" r="3" fill="#22805e"><title>n=10000, nanoseconds per query=1.83e+03, samples=10</title></circle>
+<circle cx="582.5" cy="220.4" r="3" fill="#22805e"><title>n=100000, nanoseconds per query=2.37e+04, samples=10</title></circle>
+<circle cx="750.0" cy="90.0" r="3" fill="#22805e"><title>n=1000000, nanoseconds per query=4.79e+05, samples=10</title></circle>
+<polyline points="80.0,528.7 247.5,428.3 415.0,331.5 582.5,220.4 750.0,90.0" fill="none" stroke="#22805e"/>
+<text x="770" y="140" font-size="11" fill="#22805e">std-find / reverse / miss / 67d013f4 / seed=1234</text>
+<circle cx="80.0" cy="557.5" r="3" fill="#8d58a5"><title>n=100, nanoseconds per query=10, samples=10</title></circle>
+<circle cx="247.5" cy="558.8" r="3" fill="#8d58a5"><title>n=1000, nanoseconds per query=9.72, samples=10</title></circle>
+<circle cx="415.0" cy="555.0" r="3" fill="#8d58a5"><title>n=10000, nanoseconds per query=10.6, samples=10</title></circle>
+<circle cx="582.5" cy="550.7" r="3" fill="#8d58a5"><title>n=100000, nanoseconds per query=11.7, samples=10</title></circle>
+<circle cx="750.0" cy="546.6" r="3" fill="#8d58a5"><title>n=1000000, nanoseconds per query=12.9, samples=10</title></circle>
+<polyline points="80.0,557.5 247.5,558.8 415.0,555.0 582.5,550.7 750.0,546.6" fill="none" stroke="#8d58a5"/>
+<text x="770" y="160" font-size="11" fill="#8d58a5">std-lower-bound / reverse / miss / 67d013f4 / se</text>
+<text x="80" y="620" font-size="12">n: 100–1000000</text>
+<text x="80" y="640" font-size="12">nanoseconds per query: 4.74–4.79e+05</text></svg>

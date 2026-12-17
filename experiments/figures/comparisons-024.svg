@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="700" viewBox="0 0 1100 700">
+<rect width="1100" height="700" fill="white"/>
+<text x="55" y="35" font-size="20">67d013f4d88f1f3bd1d681c471b70339a5f4a01a / false / Release / 12345 / reverse / sort / verified_clean</text>
+<text x="55" y="62" font-size="13">log10(n) vs log10(comparisons per sort); labels include sample counts</text>
+<path d="M80 90 V590 H750" fill="none" stroke="black"/>
+<circle cx="80.0" cy="499.6" r="3" fill="#1664a6"><title>n=100, comparisons per sort=4.95e+03, samples=10</title></circle>
+<circle cx="247.5" cy="341.3" r="3" fill="#1664a6"><title>n=1000, comparisons per sort=5e+05, samples=10</title></circle>
+<circle cx="415.0" cy="183.2" r="3" fill="#1664a6"><title>n=10000, comparisons per sort=5e+07, samples=10</title></circle>
+<polyline points="80.0,499.6 247.5,341.3 415.0,183.2" fill="none" stroke="#1664a6"/>
+<text x="770" y="100" font-size="11" fill="#1664a6">insertion / reverse / 67d013f4 / seed=12345</text>
+<circle cx="80.0" cy="590.0" r="3" fill="#b94b31"><title>n=100, comparisons per sort=356, samples=10</title></circle>
+<circle cx="247.5" cy="499.0" r="3" fill="#b94b31"><title>n=1000, comparisons per sort=5.04e+03, samples=10</title></circle>
+<circle cx="415.0" cy="409.2" r="3" fill="#b94b31"><title>n=10000, comparisons per sort=6.9e+04, samples=10</title></circle>
+<circle cx="582.5" cy="322.9" r="3" fill="#b94b31"><title>n=100000, comparisons per sort=8.54e+05, samples=10</title></circle>
+<circle cx="750.0" cy="238.2" r="3" fill="#b94b31"><title>n=1000000, comparisons per sort=1.01e+07, samples=10</title></circle>
+<polyline points="80.0,590.0 247.5,499.0 415.0,409.2 582.5,322.9 750.0,238.2" fill="none" stroke="#b94b31"/>
+<text x="770" y="120" font-size="11" fill="#b94b31">merge / reverse / 67d013f4 / seed=12345</text>
+<circle cx="80.0" cy="548.9" r="3" fill="#22805e"><title>n=100, comparisons per sort=1.18e+03, samples=10</title></circle>
+<circle cx="247.5" cy="438.1" r="3" fill="#22805e"><title>n=1000, comparisons per sort=2.97e+04, samples=10</title></circle>
+<circle cx="415.0" cy="323.8" r="3" fill="#22805e"><title>n=10000, comparisons per sort=8.3e+05, samples=10</title></circle>
+<circle cx="582.5" cy="207.5" r="3" fill="#22805e"><title>n=100000, comparisons per sort=2.46e+07, samples=10</title></circle>
+<circle cx="750.0" cy="90.0" r="3" fill="#22805e"><title>n=1000000, comparisons per sort=7.54e+08, samples=10</title></circle>
+<polyline points="80.0,548.9 247.5,438.1 415.0,323.8 582.5,207.5 750.0,90.0" fill="none" stroke="#22805e"/>
+<text x="770" y="140" font-size="11" fill="#22805e">quick / reverse / 67d013f4 / seed=12345</text>
+<text x="80" y="620" font-size="12">n: 100–1000000</text>
+<text x="80" y="640" font-size="12">comparisons per sort: 356–7.54e+08</text></svg>
