@@ -1,6 +1,6 @@
 # Data Structures & Algorithms Lab
 
-A C++20 research and learning project exploring first-principles data structures, algorithm correctness, complexity and reproducible experiments. The publication candidate is local and has not been released.
+A C++20 research and learning project exploring first-principles data structures, algorithm correctness, complexity and reproducible experiments.
 
 ## Research objectives
 
@@ -54,7 +54,7 @@ ctest --preset sanitizers
 ./build/debug/sorting_example
 ```
 
-The sanitizer preset requires GCC or Clang on a supported non-Windows platform. See [environment and debugging](docs/environment.md). GitHub Actions is configured but has not run for this publication candidate.
+The sanitizer preset requires GCC or Clang on a supported non-Windows platform. See [environment and debugging](docs/environment.md). The workflow covers Debug, Release and sanitizers; consult Actions for its current status.
 
 ## CLI and experiments
 
